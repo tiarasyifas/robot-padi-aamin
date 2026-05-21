@@ -1,7 +1,1 @@
-<?xml version="1.0"?>
-<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robot_padi">
-
-    <xacro:include filename="robot_padi.xacro"/>
-    <xacro:include filename="ros2_control.xacro"/>
-    <!-- <xacro:include filename="gazebo_plugin.xacro"/> -->
-</robot>
+/home/tiara/TA_robotpadi/src/robotpadi/urdf/main.xacro

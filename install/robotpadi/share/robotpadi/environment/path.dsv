@@ -1,1 +1,1 @@
-prepend-non-duplicate-if-exists;PATH;bin
+/home/tiara/TA_robotpadi/build/robotpadi/ament_cmake_environment_hooks/path.dsv

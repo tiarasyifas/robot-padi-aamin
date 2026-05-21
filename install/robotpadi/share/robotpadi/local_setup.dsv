@@ -1,2 +1,1 @@
-source;share/robotpadi/environment/ament_prefix_path.sh
-source;share/robotpadi/environment/path.sh
+/home/tiara/TA_robotpadi/build/robotpadi/ament_cmake_environment_hooks/local_setup.dsv

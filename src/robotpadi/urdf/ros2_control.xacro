@@ -33,7 +33,7 @@
   
    <gazebo>
       <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
-        <parameters>/home/satyo03/TA_robotpadi/install/robotpadi/share/robotpadi/config/diff_drive_controller.yaml</parameters>
+        <parameters>/home/tiara/TA_robotpadi/install/robotpadi/share/robotpadi/config/diff_drive_controller.yaml</parameters>
       </plugin>
   </gazebo>
 </robot>
